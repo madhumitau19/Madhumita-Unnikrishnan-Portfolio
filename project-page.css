@@ -25,6 +25,7 @@ a:hover{
     display: none;
 }
 
+
 body{
     padding: 35px;
     /* display: flex; */
@@ -116,8 +117,8 @@ body{
 }
 
 #resume{
-    width: calc(90dvw - 65px);
-    left: calc(65px + 10%);
+    width: calc(90dvw - 55px);
+    left: calc(55px + 10%);
     height: 100dvh;
     background-color: var(--bg-black);
     position: fixed;
@@ -226,6 +227,18 @@ video{
 }
 .img{
     width: 100%;
+}
+#web-section, #vid-section{
+    text-align: center;
+    margin-top: 60px;
+    margin-bottom: 30px;
+}
+
+.words{
+    width: 30%;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    text-align: center;
 }
 
 /* MOBILE */
